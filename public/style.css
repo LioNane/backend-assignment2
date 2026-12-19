@@ -1,9 +1,20 @@
-body {
-  background-color: #f4f6f9;
-  padding-top: 60px;
+* {
+  box-sizing: border-box;
 }
 
-.calculator-box {
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f4f6f9;
+  color: #212529;
+  padding: 60px 16px 24px;
+}
+
+.container {
+  width: 100%;
+}
+
+.card {
   max-width: 420px;
   margin: 0 auto;
   background: #ffffff;
@@ -12,21 +23,76 @@ body {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-input.form-control {
-  border-radius: 6px;
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  font-weight: 500;
+  text-align: center;
 }
 
-button.btn {
+.subtitle {
+  margin: 0 0 20px;
+  font-size: 0.9rem;
+  color: #6c757d;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+input {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 1rem;
+  color: #212529;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
   border-radius: 6px;
+  outline: none;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+input:focus {
+  border-color: #86b7fe;
+  box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.25);
+}
+
+button {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 1rem;
   font-weight: 600;
+  color: #ffffff;
+  background-color: #0d6efd;
+  border: 1px solid #0d6efd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
 }
 
-.result-box {
+button:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+.message-box {
   margin-top: 20px;
   padding: 15px;
   border-radius: 6px;
   text-align: center;
   font-weight: bold;
+}
+
+.error {
+  background-color: #f8d7da;
+  color: #842029;
 }
 
 .underweight {
